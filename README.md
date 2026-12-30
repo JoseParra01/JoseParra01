@@ -10,7 +10,7 @@ I build software for the steps people often do by hand, from matching a meeting 
 | Project | What I built | Explore |
 | --- | --- | --- |
 | **Pana Barber** | A computer vision pilot that checks front and side photos and helps barbers compare cuts with clients. | [Try illustrated portraits](https://panabarber.indigitalsoluciones.com/) · [About Pana Barber](proyectos/panabarber.md#english) |
-| **Kathana** | A Python lab to compare how a recurrent network responds to the same inputs with and without memory. | [Compare decisions](https://kathana.indigitalsoluciones.com/) |
+| **Kathana** | I built and tested a bot for farming, hunting and healing in a game. Its pretrained neural network keeps learning through use. | [Explore Kathana](https://kathana.com.mx/) · [About Kathana](proyectos/kathana.md#english) |
 | **Notetaker** | A workflow that turns authorized Teams recordings into PDF minutes with owners and deadlines. | [Trace a task to its source](https://notetaker.indigitalsoluciones.com/) · [About Notetaker](proyectos/notetaker.md#english) |
 | **CasaRadar** | A real estate search connected to a CRM. A buyer can start signing up on a laptop, verify an email on a phone and continue there. | [Explore listings](https://casaradar.mx/) |
 | **Pulse** | A Java app for Android and Wear OS to check Codex usage, adjust alerts and review dictated messages. | [Simulate the watch](https://pulse-watch.indigitalsoluciones.com/) · [About Pulse](proyectos/pulse-watch.md#english) |
@@ -36,7 +36,7 @@ The interactive examples use illustrations, sample data or prepared scenarios. T
 Me gusta encontrar el paso que más trabajo le cuesta a un equipo y construir una herramienta para resolverlo. Estos son algunos ejemplos de mi trabajo en IA aplicada, automatización y desarrollo web.
 
 - **[Pana Barber](https://panabarber.indigitalsoluciones.com/)** · Guié la captura de fotos de frente y de perfil para ayudar al barbero a comparar opciones de corte. La versión pública funciona con retratos ilustrados. · [Ficha de Pana Barber](proyectos/panabarber.md)
-- **[Kathana](https://kathana.indigitalsoluciones.com/)** · Construí un laboratorio en Python para ver cómo cambia la decisión de una red recurrente al activar o desactivar su memoria.
+- **[Kathana](https://kathana.com.mx/)** · Desarrollé y probé en el juego un bot para farmear, cazar y curar. Su red neuronal preentrenada sigue aprendiendo con el uso. · [Ficha de Kathana](proyectos/kathana.md)
 - **[Notetaker](https://notetaker.indigitalsoluciones.com/)** · Convertí grabaciones autorizadas de Teams en minutas con tareas, responsables y fechas. El ejemplo permite volver al fragmento que sustenta cada tarea. · [Ficha de Notetaker](proyectos/notetaker.md)
 - **[CasaRadar](https://casaradar.mx/)** · Conecté las consultas inmobiliarias con el CRM. Con Next.js y Supabase adapté el registro para poder iniciarlo en la computadora y terminarlo en el celular.
 - **[Pulse](https://pulse-watch.indigitalsoluciones.com/)** · Desarrollé una app en Java para consultar la cuota de Codex en el reloj, configurar alertas y revisar un dictado antes de enviarlo. · [Ficha de Pulse](proyectos/pulse-watch.md)
